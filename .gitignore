@@ -1,0 +1,15 @@
+# Virtual Environment
+**/.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Zemax optical files
+*.zmx
+*.zos
+
+# Data files
+*.csv
