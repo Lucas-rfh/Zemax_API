@@ -1,1 +1,1 @@
-df = df.replace(superscript_pattern, '', regex=True)
+t
