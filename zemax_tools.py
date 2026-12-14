@@ -230,3 +230,5 @@ def planoconv(TheLDE, ref, csv_path, pos1, pos2):
     surf2.Radius = 0.0         # inf
     surf2.Thickness = 20.0
 
+def glass_plate(thickness, n):
+    
